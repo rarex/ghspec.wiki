@@ -1,5 +1,6 @@
-# specs
+# Specs
 
 Тестовый раздел wiki.
 
-- [Тестовая страница](specs-Test-page)
+- [Тестовая страница](specs-test-page)
+- [Тестовая страница-2](specs-test-page-2)
